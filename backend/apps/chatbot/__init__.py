@@ -1,0 +1,1 @@
+"""SmartCare chatbot application."""
