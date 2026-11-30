@@ -1,0 +1,1 @@
+"""SmartCare symptom assessment application."""
