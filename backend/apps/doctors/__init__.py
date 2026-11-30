@@ -1,0 +1,1 @@
+"""SmartCare doctor directory application."""
