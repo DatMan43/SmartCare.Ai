@@ -1,0 +1,1 @@
+"""SmartCare healthcare facilities application."""
