@@ -1,0 +1,1 @@
+"""SmartCare health information application."""
