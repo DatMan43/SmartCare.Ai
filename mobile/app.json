@@ -1,0 +1,89 @@
+{
+  "expo": {
+    "name": "SmartCare AI",
+    "slug": "smartcare-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bitcode": false,
+      "bundleIdentifier": "com.smartcareai.mobile",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSLocationWhenInUseUsageDescription": "SmartCare uses your location to find and sort nearby healthcare facilities. Your location is not shown to other users.",
+        "NSCameraUsageDescription": "SmartCare uses the camera so you can share photos and videos in private care conversations.",
+        "NSPhotoLibraryUsageDescription": "SmartCare uses your photo library so you can choose photos and videos to share in private care conversations.",
+        "NSPhotoLibraryAddUsageDescription": "SmartCare may save media you choose to keep on your device.",
+        "NSMicrophoneUsageDescription": "SmartCare uses the microphone for voice notes and private calls."
+      }
+    },
+    "android": {
+      "package": "com.smartcareai.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WAKE_LOCK",
+        "android.permission.BLUETOOTH"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "SmartCare AI uses the microphone to record voice notes."
+        }
+      ],
+      "expo-asset",
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "smartcare-updates",
+          "color": "#127c72"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "SmartCare uses your location to find nearby healthcare facilities."
+        }
+      ],
+      [
+        "@config-plugins/react-native-webrtc",
+        {
+          "microphonePermission": "SmartCare AI uses the microphone for private voice and video calls with your care team.",
+          "cameraPermission": "SmartCare AI uses the camera during private video calls with your care team."
+        }
+      ],
+      "expo-video",
+      "expo-font"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8288aa78-ebec-4e89-bdf2-226f31f16b1f"
+      }
+    }
+  }
+}
