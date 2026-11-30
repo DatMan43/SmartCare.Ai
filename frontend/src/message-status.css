@@ -1,0 +1,14 @@
+.message-checks,
+.message-read-checks {
+  margin-left: 6px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.message-checks {
+  color: #8b9a95;
+}
+
+.message-read-checks {
+  color: #159bd1;
+}
