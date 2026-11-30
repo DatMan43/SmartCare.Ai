@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "SmartCare AI — Healthcare Companion",
+  "short_name": "SmartCare",
+  "description": "Access your SmartCare health information and care services.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f8f7",
+  "theme_color": "#127c72",
+  "icons": [
+    { "src": "/icons/smartcare-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/smartcare-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
